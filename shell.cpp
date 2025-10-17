@@ -173,7 +173,7 @@ bool parse_line(const std::string& line, std::vector<Command>& commands, bool& b
     }
 
     // Split tokens into command segments based on the pipe '|' operator.
-    int cmd_start_idx = 0;
+    size_t cmd_start_idx = 0;
     for (size_t i = 0; i <= tokens.size(); ++i) {
         if (i == tokens.size() || tokens[i] == "|") {
             if (i == cmd_start_idx) {
