@@ -15,7 +15,7 @@ CXX = g++
 CXXFLAGS = -std=c++20 -Wall -Wextra -Werror -g
 
 # The final executable name
-TARGET = shell
+TARGET = simple_shell
 
 # The source file
 SRC = shell.cpp
